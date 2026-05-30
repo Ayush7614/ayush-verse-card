@@ -1,0 +1,33 @@
+name: Example — scaffold your own card
+
+on:
+  workflow_dispatch:
+    inputs:
+      card-name:
+        description: Package name
+        required: true
+        default: my-verse-card
+      display-name:
+        description: Your name
+        required: true
+        default: Your Name
+      github-handle:
+        description: GitHub handle
+        required: true
+        default: your-handle
+
+jobs:
+  scaffold:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/verse-card-scaffold
+        with:
+          card-name: ${{ inputs.card-name }}
+          display-name: ${{ inputs.display-name }}
+          github-handle: ${{ inputs.github-handle }}
+          tagline: "Your tagline here"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verse-card-scaffold
+          path: verse-card/

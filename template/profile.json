@@ -1,0 +1,10 @@
+{
+  "packageName": "your-verse-card",
+  "displayName": "Your Name",
+  "githubHandle": "your-github-handle",
+  "tagline": "Your one-line identity",
+  "location": "City, Country",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/your-github-handle" }
+  ]
+}

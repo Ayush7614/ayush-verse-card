@@ -1,0 +1,62 @@
+name: "NeuralVerse Card Scaffold"
+description: "Scaffold a personalized terminal business card (npm + Python) from the ayush-verse-card template"
+author: "Ayush Kumar"
+branding:
+  icon: "terminal"
+  color: "orange"
+
+inputs:
+  card-name:
+    description: "Package name (npm/PyPI), e.g. my-verse-card"
+    required: true
+  display-name:
+    description: "Your display name shown in the card"
+    required: true
+  github-handle:
+    description: "GitHub username without @"
+    required: true
+  tagline:
+    description: "One-line tagline"
+    required: false
+    default: "Builder · Open Source · Terminal vibes"
+  output-dir:
+    description: "Directory to write scaffolded files"
+    required: false
+    default: "verse-card"
+
+outputs:
+  output-path:
+    description: "Path where scaffold was written"
+    value: ${{ steps.scaffold.outputs.path }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Scaffold from template
+      id: scaffold
+      shell: bash
+      run: |
+        set -euo pipefail
+        OUT="${{ inputs.output-dir }}"
+        mkdir -p "$OUT"
+        CARD="${{ inputs.card-name }}"
+        NAME="${{ inputs.display-name }}"
+        HANDLE="${{ inputs.github-handle }}"
+        TAG="${{ inputs.tagline }}"
+
+        cat > "$OUT/profile.json" <<EOF
+        {
+          "packageName": "${CARD}",
+          "displayName": "${NAME}",
+          "githubHandle": "${HANDLE}",
+          "tagline": "${TAG}"
+        }
+        EOF
+
+        if [ -d "${{ github.workspace }}/template" ]; then
+          cp -R "${{ github.workspace }}/template/"* "$OUT/"
+        fi
+
+        echo "Scaffolded verse card metadata at $OUT/profile.json"
+        echo "Next: edit packages/cli/src/data.js and python/src/*/data.py, then publish."
+        echo "path=$OUT" >> "$GITHUB_OUTPUT"

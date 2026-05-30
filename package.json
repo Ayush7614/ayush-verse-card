@@ -1,0 +1,45 @@
+{
+  "name": "ayush-verse",
+  "version": "1.0.0",
+  "description": "NeuralVerse transmission — Felix-Ayush's terminal business card. Run: npx ayush-verse",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "ayush-verse": "packages/cli/bin/cli.js",
+    "ayush": "packages/cli/bin/cli.js"
+  },
+  "files": [
+    "packages/cli"
+  ],
+  "scripts": {
+    "start": "node packages/cli/bin/cli.js",
+    "test": "node --test packages/cli/test/*.test.js"
+  },
+  "keywords": [
+    "npx",
+    "business-card",
+    "cli",
+    "devrel",
+    "terminal",
+    "neuralverse",
+    "ayush7614"
+  ],
+  "author": "Ayush Kumar <67006255+Ayush7614@users.noreply.github.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ayush7614/ayush-verse-card.git"
+  },
+  "homepage": "https://github.com/Ayush7614/ayush-verse-card#readme",
+  "bugs": {
+    "url": "https://github.com/Ayush7614/ayush-verse-card/issues"
+  },
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.4.1",
+    "gradient-string": "^3.0.0",
+    "ora": "^8.2.0"
+  }
+}
