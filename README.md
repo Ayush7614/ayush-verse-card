@@ -127,7 +127,7 @@ ayush-verse-card/
 2. Create GitHub Release `v1.0.0`
 3. Workflows publish to npm and PyPI
 
-Details: [docs/PUBLISHING.md](docs/PUBLISHING.md)
+Details: [docs/PUBLISH_STEP_BY_STEP.md](docs/PUBLISH_STEP_BY_STEP.md) (start here) · [docs/PUBLISHING.md](docs/PUBLISHING.md)
 
 ---
 

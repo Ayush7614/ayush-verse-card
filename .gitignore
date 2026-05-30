@@ -9,7 +9,9 @@ __pycache__/
 *.py[cod]
 .Python
 .venv/
+.venv-publish/
 venv/
+python/dist/
 .python-version
 *.egg-info/
 .eggs/
