@@ -1,9 +1,12 @@
 # ayush-verse-card · NeuralVerse Transmission
 
-[![npm](https://img.shields.io/npm/v/ayush-verse?label=npm)](https://www.npmjs.com/package/ayush-verse)
-[![PyPI](https://img.shields.io/pypi/v/ayush-verse?label=pypi)](https://pypi.org/project/ayush-verse/)
+[![CI](https://github.com/Ayush7614/ayush-verse-card/actions/workflows/ci.yml/badge.svg)](https://github.com/Ayush7614/ayush-verse-card/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/badge/npm-ayush--verse-CB3837?logo=npm)](https://www.npmjs.com/package/ayush-verse)
+[![PyPI](https://img.shields.io/badge/pypi-ayush--verse-3775A9?logo=pypi)](https://pypi.org/project/ayush-verse/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/Ayush7614/ayush-verse-card?style=social)](https://github.com/Ayush7614/ayush-verse-card)
+
+> **Badges:** npm/PyPI show package names until first publish. After release, swap to dynamic version badges: `npm/v/ayush-verse` and `pypi/v/ayush-verse` (see [docs/PUBLISHING.md](docs/PUBLISHING.md)).
 
 > **Your terminal, your handshake.** A original CLI business card for [Felix-Ayush (@Ayush7614)](https://github.com/Ayush7614) — not a fork of anyone else's npx card. Boot sequence, ember gradient aesthetic, interactive channels, npm **and** Python.
 

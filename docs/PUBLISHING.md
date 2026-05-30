@@ -1,5 +1,16 @@
 # Publishing guide
 
+## Fix README badges after first publish
+
+Replace the static npm/PyPI badges in `README.md` with:
+
+```markdown
+[![npm](https://img.shields.io/npm/v/ayush-verse?label=npm)](https://www.npmjs.com/package/ayush-verse)
+[![PyPI](https://img.shields.io/pypi/v/ayush-verse?label=pypi)](https://pypi.org/project/ayush-verse/)
+```
+
+Remove the callout note under the badges once both registries show a version.
+
 ## Prerequisites
 
 - Unique package names on [npm](https://www.npmjs.com/) and [PyPI](https://pypi.org/) (e.g. `ayush-verse` — check availability before first publish).
